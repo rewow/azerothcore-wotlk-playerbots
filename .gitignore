@@ -135,5 +135,8 @@ e2e/local/**
 e2e/go.work
 e2e/go.work.sum
 
+# custom world sql of this fork (data/sql/custom/db_world), applied by the updater
+!/data/sql/custom/db_world/
+
 .cache
 compile_commands.json
